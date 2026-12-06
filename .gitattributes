@@ -1,3 +1,4 @@
+# **/*.sec.env            filter=git-crypt    diff=git-crypt
 **/*.secret.env         filter=git-crypt    diff=git-crypt
 # **/*.sqlite3            filter=git-crypt    diff=git-crypt
 **/database/**/*        filter=git-crypt    diff=git-crypt
